@@ -8,7 +8,7 @@ Official signed Android APK releases for **RiftHook Ltd.** applications.
 
 | App | Package ID | Latest Version | Description | Download |
 | :--- | :--- | :--- | :--- | :--- |
-| **AE POINT CALC** | `com.rifthook.studios.aepointcalc` | `v1.0.0` | Free Fire tournament standings calculator & high-resolution poster generator (Classic Scrims, Match-by-Match, & Champion Rush). | [Releases](../../releases) |
+| **AE POINT CALC** | `com.rifthook.studios.aepointcalc` | `v2.94.29.0` | Free Fire tournament standings calculator & high-resolution poster generator (Classic Scrims, Match-by-Match, & Champion Rush). | [Releases](../../releases) |
 
 ---
 
@@ -19,6 +19,7 @@ Official signed Android APK releases for **RiftHook Ltd.** applications.
 - **Slot-Based Lobby Management:** Assign custom slot numbers and sort tied teams by slot.
 - **Champion Rush & Top-N Highlights:** Highlight Top N teams or every team reaching your target point threshold.
 - **HD Poster Export:** Export `1024 × 1024` Champion Overall, Classic Scrims, and Match-by-Match PNG posters directly to your Gallery or share to WhatsApp/Discord.
+- **OTA Updater & Settings:** Built-in RiftStudio OTA update checker, 3-screen Settings/Updater/About workflow, and live developer/support links.
 
 ---
 
