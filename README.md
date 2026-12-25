@@ -35,4 +35,4 @@ All APKs in Releases are signed by **RiftHook Ltd.** and include `SHA256SUMS.txt
 
 ---
 
-© 2026 **RiftHook Ltd.** • [agentesports.in](https://agentesports.in) • [rifthook.2bd.net](https://rifthook.2bd.net)
+© 2026 **RiftHook Ltd.** • [agentesports.in](https://agentesports.in) • [RiftHook Ltd.](https://rifthook.2bd.net)
