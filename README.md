@@ -1,6 +1,6 @@
 # RiftHook Android Apps — Official APKs
 
-Official signed Android APK releases for **RiftHook Ltd.** / **LucaBox Studio** applications.
+Official signed Android APK releases for **RiftHook Ltd.** applications.
 
 ---
 
